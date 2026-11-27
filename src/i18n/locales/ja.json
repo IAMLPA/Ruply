@@ -1,0 +1,60 @@
+{
+  "common": {
+    "add": "追加",
+    "delete": "削除",
+    "save": "保存",
+    "cancel": "キャンセル",
+    "today": "今日",
+    "viewAll": "すべて表示",
+    "collapse": "閉じる",
+    "error": "エラー",
+    "emptyContent": "まだ登録された内容はありません。"
+  },
+
+  "routines": {
+    "title": "ルーティンを探す",
+    "description": "他のユーザーのトレーニングルーティンを見つけて、自分のルーティンに追加しましょう。",
+    "publicRoutines": "公開ルーティン",
+    "createRoutine": "マイルーティンを作成"
+  },
+  "reviews": {
+    "title": "トレーニング評価",
+    "description": "YouTubeショートやInstagramリールのトレーニング方法を評価・共有しましょう。",
+    "videos": "トレーニング動画",
+    "addVideo": "トレーニング動画を登録"
+  },
+  "settings": {
+    "language": "言語設定",
+    "languageSaveError": "言語設定を保存できませんでした。"
+  },
+  "tabs": {
+    "workout": "トレーニング記録",
+    "routines": "ルーティンを探す",
+    "reviews": "トレーニング評価",
+    "profile": "マイページ"
+  },
+  "workout": {
+    "title": "トレーニング記録",
+    "addExercise": "種目を追加",
+    "exerciseName": "種目名",
+    "sets": "セット",
+    "weight": "重量 (kg)",
+    "reps": "回数",
+    "addSet": "セットを追加",
+    "maxWeight": "最大重量",
+    "totalVolume": "総挙上重量",
+    "previousComparison": "前回の記録と比較",
+    "noPrevious": "比較できる過去の記録がありません。",
+    "calendar": "トレーニングカレンダー",
+    "subtitle": "種目を追加して記録しましょう。",
+    "loading": "トレーニング記録を読み込み中...",
+    "loadError": "トレーニング記録を読み込めませんでした。",
+    "saveError": "トレーニング記録を保存できませんでした。",
+    "savedExercises": "登録済みの種目",
+    "exercisePlaceholder": "例：ベンチプレス",
+    "exerciseNameRequired": "種目名を入力してください。",
+    "alreadyAdded": "選択した日付にはすでに登録されています。",
+    "emptyExercises": "まだ種目が登録されていません。",
+    "recordedDate": "トレーニング記録がある日"
+  }
+}

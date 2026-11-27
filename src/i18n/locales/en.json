@@ -1,0 +1,60 @@
+{
+  "common": {
+    "add": "Add",
+    "delete": "Delete",
+    "save": "Save",
+    "cancel": "Cancel",
+    "today": "Today",
+    "viewAll": "View All",
+    "collapse": "Collapse",
+    "error": "Error",
+    "emptyContent": "Nothing has been added yet."
+  },
+  "settings": {
+    "language": "Language",
+    "languageSaveError": "Failed to save language settings."
+  },
+
+  "routines": {
+    "title": "Explore Routines",
+    "description": "Discover workout routines shared by others and add them to your own.",
+    "publicRoutines": "Public Routines",
+    "createRoutine": "Create My Routine"
+  },
+  "reviews": {
+    "title": "Exercise Reviews",
+    "description": "Rate and share exercise techniques from YouTube Shorts and Instagram Reels.",
+    "videos": "Workout Videos",
+    "addVideo": "Add Workout Video"
+  },
+  "tabs": {
+    "workout": "Workout Log",
+    "routines": "Explore Routines",
+    "reviews": "Exercise Reviews",
+    "profile": "My Profile"
+  },
+  "workout": {
+    "title": "Workout Log",
+    "addExercise": "Add Exercise",
+    "exerciseName": "Exercise Name",
+    "sets": "Sets",
+    "weight": "Weight (kg)",
+    "reps": "Reps",
+    "addSet": "Add Set",
+    "maxWeight": "Max Weight",
+    "totalVolume": "Total Volume",
+    "previousComparison": "Previous Workout Comparison",
+    "noPrevious": "No previous workout record found.",
+    "calendar": "Workout Calendar",
+    "subtitle": "Add exercises and track your progress.",
+    "loading": "Loading workout records...",
+    "loadError": "Failed to load workout records.",
+    "saveError": "Failed to save workout records.",
+    "savedExercises": "Saved Exercises",
+    "exercisePlaceholder": "e.g. Bench Press",
+    "exerciseNameRequired": "Please enter an exercise name.",
+    "alreadyAdded": "This exercise is already added for the selected date.",
+    "emptyExercises": "No exercises added yet.",
+    "recordedDate": "Days with workout records"
+  }
+}

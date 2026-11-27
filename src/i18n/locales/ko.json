@@ -1,0 +1,60 @@
+{
+  "common": {
+    "add": "추가",
+    "delete": "삭제",
+    "save": "저장",
+    "cancel": "취소",
+    "today": "오늘",
+    "viewAll": "전체 보기",
+    "collapse": "접기",
+    "error": "오류",
+    "emptyContent": "아직 등록된 내용이 없습니다."
+  },
+
+  "routines": {
+    "title": "루틴 탐색",
+    "description": "다른 사용자의 운동 루틴을 발견하고 내 루틴으로 가져오세요.",
+    "publicRoutines": "공개 루틴",
+    "createRoutine": "내 루틴 만들기"
+  },
+  "reviews": {
+    "title": "운동법 평가",
+    "description": "유튜브 쇼츠와 인스타그램 릴스의 운동법을 평가하고 공유하세요.",
+    "videos": "운동 영상",
+    "addVideo": "운동 영상 등록"
+  },
+  "settings": {
+    "language": "언어 설정",
+    "languageSaveError": "언어 설정을 저장하지 못했습니다."
+  },
+  "tabs": {
+    "workout": "운동 기록",
+    "routines": "루틴 탐색",
+    "reviews": "운동법 평가",
+    "profile": "마이"
+  },
+  "workout": {
+    "title": "운동 기록",
+    "addExercise": "운동 추가",
+    "exerciseName": "운동 이름",
+    "sets": "세트",
+    "weight": "무게 (kg)",
+    "reps": "횟수",
+    "addSet": "세트 추가",
+    "maxWeight": "최대 중량",
+    "totalVolume": "총 운동량",
+    "previousComparison": "이전 운동 비교",
+    "noPrevious": "비교할 이전 운동 기록이 없습니다.",
+    "calendar": "운동 기록 달력",
+    "subtitle": "운동을 추가하고 기록하세요.",
+    "loading": "운동 기록 불러오는 중...",
+    "loadError": "운동 기록을 불러오지 못했습니다.",
+    "saveError": "운동 기록 저장에 실패했습니다.",
+    "savedExercises": "등록된 운동",
+    "exercisePlaceholder": "예: 벤치프레스",
+    "exerciseNameRequired": "운동 이름을 입력해 주세요.",
+    "alreadyAdded": "선택한 날짜에 이미 등록된 운동입니다.",
+    "emptyExercises": "아직 등록된 운동이 없습니다.",
+    "recordedDate": "운동 기록이 있는 날짜"
+  }
+}
